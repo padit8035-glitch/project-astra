@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vite/
+*.log
+.DS_Store
+Thumbs.db
+assets/blender/*.blend1
+qa/benchmarks/*.tmp
+.env
+.env.*
+!.env.example
+*.pem
+*.key
