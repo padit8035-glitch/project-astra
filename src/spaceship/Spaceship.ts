@@ -87,7 +87,7 @@ export class Spaceship {
     let source = 'Blender GLB';
 
     try {
-      const gltf = await loader.loadAsync('/assets/models/ASTRA01_Vanguard.glb');
+      const gltf = await loader.loadAsync('./assets/models/ASTRA01_Vanguard.glb');
       model = gltf.scene;
       model.name = 'ASTRA01_GLB_Model';
     } catch {

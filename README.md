@@ -1,5 +1,7 @@
 # PROJECT ASTRA — Realistic 3D Space Exploration Simulator
 
+**Live Playable Demo:** **[https://padit8035-glitch.github.io/project-astra/](https://padit8035-glitch.github.io/project-astra/)** *(Play directly in any WebGL2 browser — no install needed)*
+
 **PROJECT ASTRA** is an original, realistic sci-fi 3D deep-space exploration simulator built from the ground up with **Three.js (WebGL2)**, **TypeScript**, **Vite**, **Rapier3D WASM**, and **Blender 4.2**. Pilot the multi-role spacecraft `ASTRA-01 Vanguard` across 3 distinct star systems spanning `7.2–48.5 km` orbital shells — featuring 8 procedural GLSL planetary shaders, orbital revolutions, moving & tumbling asteroid belts, twin-tailed passing comets, a relativistic Black Hole, live 3D cockpit MFDs, and interstellar Hyperjump.
 
 ---

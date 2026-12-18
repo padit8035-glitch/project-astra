@@ -557,7 +557,7 @@ export class StarSystem {
       if (typeof window !== 'undefined') {
         try {
           const loader = new GLTFLoader();
-          const gltf = await loader.loadAsync('/assets/models/Asteroid_Set.glb');
+          const gltf = await loader.loadAsync('./assets/models/Asteroid_Set.glb');
           gltf.scene.traverse((child) => {
             if ((child as THREE.Mesh).isMesh) {
               const m = child as THREE.Mesh;
